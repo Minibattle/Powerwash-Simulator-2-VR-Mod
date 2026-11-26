@@ -4,7 +4,8 @@
 
 A mod for PowerWash Simulator 2 that implements VR. Designed to feel eloquent and add physical interactions to the game to make it feel like a native VR update was added to the game. Currently much better than the first game's official implementation.
 
-# Main Features
+> [!NOTE]
+> # Main Features
 ## Nozzle Belt
 A belt appears on your hip with grabbable nozzles that can be attached physically, just like in the first game's official VR port. You can even throw them now!
 
@@ -48,12 +49,27 @@ There's full individual finger tracking and a custom control configuration to ta
 - Character cosmetics refelct on your backpack and hands
 - Much much more!
 
-# Install
+# Easy Install
 Grab the latest [Release](https://github.com/Minibattle/Powerwash-Simulator-2-VR-Mod/releases) and run the "install.cmd". That's it!
 <br>
 <br>
 If you'd like to manually install the mod and are familiar with melonloader mods, you can also just grab the dll and the unity plugins included in the manual install zip.
 
-> [!NOTE]
-> **Disclaimer:** This mod is made with AI tools.
+<br>
+
+## AI Use
+- This mod was built with a lot of help from AI. There is absolutely ZERO AI generated art, sounds, assets, or visuals.
+- AI (Claude by Anthropic): wrote most of the code and ran automated tests in the game.
+
+<br>
+
+- I designed the mod and played every change, tested for problems and decided how everything should look, feel and play.
+
+- I know AI is a touchy subject in general- I've a video to covering this type of usage and why I believe it can be good when used correctly. That can be found [here](https://youtu.be/rEB32mS8nWE)
+
+<div align="center">
+  
+[<img width="640" height="360" alt="rEB32mS8nWE-HD" src="https://github.com/user-attachments/assets/25bc9326-da53-40bf-a376-c944620ed805" />](https://youtu.be/rEB32mS8nWE)
+
+</div>
 
