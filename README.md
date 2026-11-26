@@ -61,10 +61,7 @@ If you'd like to manually install the mod and are familiar with melonloader mods
 - This mod was built with a lot of help from AI. There is absolutely ZERO AI generated art, sounds, assets, or visuals.
 - AI (Claude by Anthropic): wrote most of the code and ran automated tests in the game.
 
-<br>
-
 - I designed the mod and played every change, tested for problems and decided how everything should look, feel and play.
-
 - I know AI is a touchy subject in general- I've a video to covering this type of usage and why I believe it can be good when used correctly. That can be found [here](https://youtu.be/rEB32mS8nWE)
 
 <div align="center">
