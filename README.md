@@ -62,7 +62,7 @@ If you'd like to manually install the mod and are familiar with melonloader mods
 - AI (Claude by Anthropic): wrote most of the code and ran automated tests in the game.
 
 - I designed the mod and played every change, tested for problems and decided how everything should look, feel and play.
-- I know AI is a touchy subject in general- Ss, I've made a video to covering this type of usage and why I believe it can be good when used correctly. That can be found [here](https://youtu.be/rEB32mS8nWE)
+- I know AI is a touchy subject in general- So, I've made a video to covering this type of usage and why I believe it can be good when used correctly. That can be found [here](https://youtu.be/rEB32mS8nWE)
 
 <div align="center">
   
