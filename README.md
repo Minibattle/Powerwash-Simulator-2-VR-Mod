@@ -2,10 +2,9 @@
 # Click [Here](https://youtu.be/MPnNcnfp2vA) To Watch the Trailer
 [<img width="2559" height="1439" alt="Screenshot 2026-10-29 154326" src="https://github.com/user-attachments/assets/54de3e65-7096-4b6b-b913-7f2f4de29dea" />](https://youtu.be/MPnNcnfp2vA)
 
-A mod for PowerWash Simulator 2 that implements VR. Designed to feel eloquent and add physical interactions to the game to make it feel like a native VR update was added to the game. Currently much better than the first game's official implementation.
+A mod for [PowerWash Simulator 2](https://store.steampowered.com/app/2968420/PowerWash_Simulator_2/) that implements VR. Designed to feel eloquent and add physical interactions to the game to make it feel like a native VR update was added to the game. Currently much better than the first game's official implementation.
 
-> [!NOTE]
-> # Main Features
+# Main Features
 ## Nozzle Belt
 A belt appears on your hip with grabbable nozzles that can be attached physically, just like in the first game's official VR port. You can even throw them now!
 
@@ -50,10 +49,13 @@ There's full individual finger tracking and a custom control configuration to ta
 - Much much more!
 
 # Easy Install
-Grab the latest [Release](https://github.com/Minibattle/Powerwash-Simulator-2-VR-Mod/releases) and run the "install.cmd". That's it!
-<br>
-<br>
-If you'd like to manually install the mod and are familiar with melonloader mods, you can also just grab the dll and the unity plugins included in the manual install zip.
+- Grab the latest [Release](https://github.com/Minibattle/Powerwash-Simulator-2-VR-Mod/releases) and run the "install.cmd". That's it!
+
+- If you'd like to manually install the mod and are familiar with melonloader mods, you can also just grab the dll and the unity plugins included in the manual install zip.
+
+- [<img width="25" height="25" alt="Steam_icon_logo svg (1)" src="https://github.com/user-attachments/assets/8dc9ccc8-aab6-4a25-ae78-327dc001f86b" />](https://store.steampowered.com/app/2968420/PowerWash_Simulator_2/) This is a mod for the Steam version of the game. Other storefronts are untested and may not work. Buy the game [here](https://store.steampowered.com/app/2968420/PowerWash_Simulator_2/)
+
+- If someone is willing to test/get me access to other storefront versions, I'd love to port the mod 
 
 <br>
 
