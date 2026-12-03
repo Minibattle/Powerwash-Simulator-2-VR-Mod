@@ -55,7 +55,10 @@ There's full individual finger tracking and a custom control configuration to ta
 
 - [<img width="25" height="25" alt="Steam_icon_logo svg (1)" src="https://github.com/user-attachments/assets/8dc9ccc8-aab6-4a25-ae78-327dc001f86b" />](https://store.steampowered.com/app/2968420/PowerWash_Simulator_2/) This is a mod for the Steam version of the game. Other storefronts are untested and may not work. Buy the game [here](https://store.steampowered.com/app/2968420/PowerWash_Simulator_2/)
 
-- If someone is willing to test/get me access to other storefront versions, I'd love to port the mod 
+- If someone is willing to test/get me access to other storefront versions, I'd love to port the mod
+
+# Known Issues
+- In multiplayer, clients can sometimes have a hard time placing grabbed objects
 
 <br>
 
